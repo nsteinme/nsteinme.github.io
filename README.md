@@ -35,4 +35,4 @@ then copy `out-personal/*` over the files here and commit. Adding a paper means 
   existing links to them keep working. Nothing on the current pages uses this folder.
 - `publications/` and `cv/` — one-line redirect pages, so the old `/publications/` and
   `/cv/` URLs still land somewhere sensible.
-- `Steinmetz_CV_2026-08-11.pdf` — the current CV, linked from both pages.
+- `Steinmetz_CV_2026-12-23.pdf` — the current CV, linked from both pages.
